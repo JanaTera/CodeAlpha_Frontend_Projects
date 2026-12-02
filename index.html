@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visual Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Visual Gallery<span>.</span></h1>
+        <p>A collection of moments, places and perspectives.</p>
+    </header>
+
+    <nav class="filters">
+        <button class="filter active" data-category="all">All</button>
+        <button class="filter" data-category="nature">Nature</button>
+        <button class="filter" data-category="architecture">Architecture</button>
+        <button class="filter" data-category="travel">Travel</button>
+    </nav>
+
+    <main class="gallery" id="gallery"></main>
+
+    <div class="lightbox" id="lightbox">
+        <button class="close" id="close">&times;</button>
+        <button class="prev" id="prev">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-image" src="" alt="Selected gallery image">
+            <p id="image-caption"></p>
+        </div>
+        <button class="next" id="next">&#10095;</button>
+    </div>
+
+    <footer>
+        <p>© 2026 Visual Gallery | Created with HTML, CSS & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
