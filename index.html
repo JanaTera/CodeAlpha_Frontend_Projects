@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jana Tera | Portfolio</title>
+    <title>Melody | Music Player</title>
 
     <link rel="stylesheet" href="style.css">
 
@@ -15,226 +15,80 @@
 
 <body>
 
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">Jana<span>.</span></a>
+    <main class="player-container">
 
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+        <!-- Header -->
+        <header class="top-bar">
+            <a href="#" class="logo">melody<span>.</span></a>
+            <p>YOUR MUSIC, YOUR MOMENT</p>
+        </header>
 
-            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
-                ☰
-            </button>
-        </nav>
-    </header>
+        <!-- Main Player -->
+        <section class="player">
 
-    <!-- Hero Section -->
-    <section class="hero" id="home">
-        <div class="hero-content">
-            <p class="intro">HELLO, I'M</p>
+            <div class="section-label">NOW PLAYING</div>
 
-            <h1>Jana <span>Tera</span></h1>
-
-            <h2>AI Graduate & <span>Frontend Developer</span></h2>
-
-            <p class="hero-description">
-                Passionate about technology, artificial intelligence,
-                and creating modern digital experiences.
-                I enjoy turning ideas into functional and beautiful websites.
-            </p>
-
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary-btn">View My Work</a>
-                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            <div class="album-art">
+                <img id="albumArt" src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=600" alt="Album artwork">
+                <div class="art-overlay">♫</div>
             </div>
 
-            <div class="social-links">
-                <a href="https://github.com/JanaTera" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                <a href="https://www.linkedin.com/in/jana-tera-81a90433a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-            </div>
-        </div>
-
-        <div class="hero-image">
-            <div class="image-circle">
-                <span>JT</span>
-            </div>
-            <div class="floating-card">Creative Developer ✨</div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="section about" id="about">
-        <div class="section-heading">
-            <p>GET TO KNOW ME</p>
-            <h2>About <span>Me</span></h2>
-        </div>
-
-        <div class="about-content">
-            <div class="about-text">
-                <h3>Turning ideas into digital experiences.</h3>
-
-                <p>
-                    I'm an Artificial Intelligence graduate with a strong
-                    interest in frontend development and modern technologies.
-                    I enjoy building creative, responsive, and user-friendly
-                    applications.
-                </p>
-
-                <p>
-                    My background in AI and programming allows me to approach
-                    problems creatively while continuously learning and
-                    exploring new technologies.
-                </p>
-
-                <a href="#contact" class="btn primary-btn">Let's Connect</a>
+            <div class="song-details">
+                <h2 id="songTitle">Midnight City</h2>
+                <p id="songArtist">M83</p>
             </div>
 
-            <div class="about-info">
-                <div class="info-box">
-                    <h3>AI</h3>
-                    <p>Academic Background</p>
-                </div>
-
-                <div class="info-box">
-                    <h3>Web</h3>
-                    <p>Development Interest</p>
-                </div>
-
-                <div class="info-box">
-                    <h3>∞</h3>
-                    <p>Learning & Creativity</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Skills Section -->
-    <section class="section skills" id="skills">
-        <div class="section-heading">
-            <p>WHAT I WORK WITH</p>
-            <h2>My <span>Skills</span></h2>
-        </div>
-
-        <div class="skills-grid">
-            <div class="skill-card">HTML5</div>
-            <div class="skill-card">CSS3</div>
-            <div class="skill-card">JavaScript</div>
-            <div class="skill-card">React</div>
-            <div class="skill-card">Python</div>
-            <div class="skill-card">Machine Learning</div>
-            <div class="skill-card">Deep Learning</div>
-            <div class="skill-card">SQL</div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="section projects" id="projects">
-        <div class="section-heading">
-            <p>MY RECENT WORK</p>
-            <h2>Featured <span>Projects</span></h2>
-        </div>
-
-        <div class="projects-grid">
-
-            <div class="project-card">
-                <div class="project-icon">🖼️</div>
-                <div class="project-info">
-                    <p class="project-category">Frontend Development</p>
-                    <h3>Image Gallery</h3>
-                    <p>
-                        A responsive image gallery featuring category filters,
-                        interactive lightbox, and smooth transitions.
-                    </p>
-                    <div class="project-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
+            <!-- Progress -->
+            <div class="progress-section">
+                <input type="range" id="progressBar" value="0" min="0" max="100">
+                <div class="time-container">
+                    <span id="currentTime">0:00</span>
+                    <span id="duration">0:00</span>
                 </div>
             </div>
 
-            <div class="project-card">
-                <div class="project-icon">🤖</div>
-                <div class="project-info">
-                    <p class="project-category">Artificial Intelligence</p>
-                    <h3>Chatra</h3>
-                    <p>
-                        A multi-tenant RAG chatbot platform that helps
-                        organizations interact with their private documents.
-                    </p>
-                    <div class="project-tags">
-                        <span>Python</span>
-                        <span>AI</span>
-                        <span>RAG</span>
-                    </div>
-                </div>
+            <!-- Audio Controls -->
+            <div class="controls">
+                <button id="shuffleBtn" class="secondary-control" title="Shuffle">⤨</button>
+                <button id="prevBtn" class="control-btn" title="Previous">|◀</button>
+                <button id="playBtn" class="play-btn" title="Play">▶</button>
+                <button id="nextBtn" class="control-btn" title="Next">▶|</button>
+                <button id="repeatBtn" class="secondary-control" title="Repeat">↻</button>
             </div>
 
-            <div class="project-card">
-                <div class="project-icon">💻</div>
-                <div class="project-info">
-                    <p class="project-category">Frontend Development</p>
-                    <h3>Personal Portfolio</h3>
-                    <p>
-                        A personal website showcasing my background,
-                        technical skills, and development projects.
-                    </p>
-                    <div class="project-tags">
-                        <span>HTML</span>
-                        <span>CSS</span>
-                        <span>JavaScript</span>
-                    </div>
-                </div>
+            <!-- Volume -->
+            <div class="volume-section">
+                <span>🔈</span>
+                <input type="range" id="volumeBar" min="0" max="1" step="0.01" value="0.7">
+                <span>🔊</span>
             </div>
 
-        </div>
-    </section>
+            <audio id="audioPlayer"></audio>
 
-    <!-- Resume Section -->
-    <section class="resume-section">
-        <h2>Interested in knowing more?</h2>
-        <p>Take a look at my resume and explore my experience.</p>
+        </section>
 
-        <a href="resume.pdf" class="btn primary-btn" download>
-            Download My Resume ↓
-        </a>
+        <!-- Playlist -->
+        <section class="playlist-section">
+            <div class="playlist-heading">
+                <div>
+                    <p class="section-label">YOUR COLLECTION</p>
+                    <h2>Playlist</h2>
+                </div>
+                <span id="songCount">3 SONGS</span>
+            </div>
 
-        <p class="resume-note">Add your CV as resume.pdf to this project folder.</p>
-    </section>
+            <div class="playlist" id="playlist">
 
-    <!-- Contact Section -->
-    <section class="section contact" id="contact">
-        <div class="section-heading">
-            <p>LET'S TALK</p>
-            <h2>Get In <span>Touch</span></h2>
-        </div>
+                <!-- Playlist songs are added by JavaScript -->
 
-        <p class="contact-description">
-            Have a project in mind or an opportunity to share?
-            I'd love to hear from you!
-        </p>
+            </div>
+        </section>
 
-        <div class="contact-links">
-            <a href="mailto:janatera419@gmail.com">✉ Email Me</a>
+        <footer>
+            <p>Made with ♡ and music by Jana Tera</p>
+        </footer>
 
-            <a href="https://github.com/JanaTera" target="_blank" rel="noopener noreferrer">
-                GitHub ↗
-            </a>
-
-            <a href="https://www.linkedin.com/in/jana-tera-81a90433a/" target="_blank" rel="noopener noreferrer">
-                LinkedIn ↗
-            </a>
-        </div>
-    </section>
-
-    <footer>
-        <p>© 2026 Jana Tera. Designed & Built with care.</p>
-    </footer>
+    </main>
 
     <script src="script.js"></script>
 </body>
