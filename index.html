@@ -4,37 +4,236 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Visual Gallery</title>
+    <title>Jana Tera | Portfolio</title>
+
     <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
     <header>
-        <h1>Visual Gallery<span>.</span></h1>
-        <p>A collection of moments, places and perspectives.</p>
+        <nav class="navbar">
+            <a href="#home" class="logo">Jana<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+                ☰
+            </button>
+        </nav>
     </header>
 
-    <nav class="filters">
-        <button class="filter active" data-category="all">All</button>
-        <button class="filter" data-category="nature">Nature</button>
-        <button class="filter" data-category="architecture">Architecture</button>
-        <button class="filter" data-category="travel">Travel</button>
-    </nav>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="intro">HELLO, I'M</p>
 
-    <main class="gallery" id="gallery"></main>
+            <h1>Jana <span>Tera</span></h1>
 
-    <div class="lightbox" id="lightbox">
-        <button class="close" id="close">&times;</button>
-        <button class="prev" id="prev">&#10094;</button>
-        <div class="lightbox-content">
-            <img id="lightbox-image" src="" alt="Selected gallery image">
-            <p id="image-caption"></p>
+            <h2>AI Graduate & <span>Frontend Developer</span></h2>
+
+            <p class="hero-description">
+                Passionate about technology, artificial intelligence,
+                and creating modern digital experiences.
+                I enjoy turning ideas into functional and beautiful websites.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn primary-btn">View My Work</a>
+                <a href="#contact" class="btn secondary-btn">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://github.com/JanaTera" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/jana-tera-81a90433a/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
         </div>
-        <button class="next" id="next">&#10095;</button>
-    </div>
+
+        <div class="hero-image">
+            <div class="image-circle">
+                <span>JT</span>
+            </div>
+            <div class="floating-card">Creative Developer ✨</div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="section-heading">
+            <p>GET TO KNOW ME</p>
+            <h2>About <span>Me</span></h2>
+        </div>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Turning ideas into digital experiences.</h3>
+
+                <p>
+                    I'm an Artificial Intelligence graduate with a strong
+                    interest in frontend development and modern technologies.
+                    I enjoy building creative, responsive, and user-friendly
+                    applications.
+                </p>
+
+                <p>
+                    My background in AI and programming allows me to approach
+                    problems creatively while continuously learning and
+                    exploring new technologies.
+                </p>
+
+                <a href="#contact" class="btn primary-btn">Let's Connect</a>
+            </div>
+
+            <div class="about-info">
+                <div class="info-box">
+                    <h3>AI</h3>
+                    <p>Academic Background</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Web</h3>
+                    <p>Development Interest</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>∞</h3>
+                    <p>Learning & Creativity</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+        <div class="section-heading">
+            <p>WHAT I WORK WITH</p>
+            <h2>My <span>Skills</span></h2>
+        </div>
+
+        <div class="skills-grid">
+            <div class="skill-card">HTML5</div>
+            <div class="skill-card">CSS3</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">React</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">Machine Learning</div>
+            <div class="skill-card">Deep Learning</div>
+            <div class="skill-card">SQL</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+        <div class="section-heading">
+            <p>MY RECENT WORK</p>
+            <h2>Featured <span>Projects</span></h2>
+        </div>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <div class="project-icon">🖼️</div>
+                <div class="project-info">
+                    <p class="project-category">Frontend Development</p>
+                    <h3>Image Gallery</h3>
+                    <p>
+                        A responsive image gallery featuring category filters,
+                        interactive lightbox, and smooth transitions.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">🤖</div>
+                <div class="project-info">
+                    <p class="project-category">Artificial Intelligence</p>
+                    <h3>Chatra</h3>
+                    <p>
+                        A multi-tenant RAG chatbot platform that helps
+                        organizations interact with their private documents.
+                    </p>
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>AI</span>
+                        <span>RAG</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-icon">💻</div>
+                <div class="project-info">
+                    <p class="project-category">Frontend Development</p>
+                    <h3>Personal Portfolio</h3>
+                    <p>
+                        A personal website showcasing my background,
+                        technical skills, and development projects.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section class="resume-section">
+        <h2>Interested in knowing more?</h2>
+        <p>Take a look at my resume and explore my experience.</p>
+
+        <a href="resume.pdf" class="btn primary-btn" download>
+            Download My Resume ↓
+        </a>
+
+        <p class="resume-note">Add your CV as resume.pdf to this project folder.</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="section-heading">
+            <p>LET'S TALK</p>
+            <h2>Get In <span>Touch</span></h2>
+        </div>
+
+        <p class="contact-description">
+            Have a project in mind or an opportunity to share?
+            I'd love to hear from you!
+        </p>
+
+        <div class="contact-links">
+            <a href="mailto:janatera419@gmail.com">✉ Email Me</a>
+
+            <a href="https://github.com/JanaTera" target="_blank" rel="noopener noreferrer">
+                GitHub ↗
+            </a>
+
+            <a href="https://www.linkedin.com/in/jana-tera-81a90433a/" target="_blank" rel="noopener noreferrer">
+                LinkedIn ↗
+            </a>
+        </div>
+    </section>
 
     <footer>
-        <p>© 2026 Visual Gallery | Created with HTML, CSS & JavaScript</p>
+        <p>© 2026 Jana Tera. Designed & Built with care.</p>
     </footer>
 
     <script src="script.js"></script>
